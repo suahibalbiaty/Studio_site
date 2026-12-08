@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Independent Game Development Team</title>
+<meta name="description" content="An independent Iraqi game development team creating original games.">
+<meta name="theme-color" content="#080D18">
+<script>try{var h=document.documentElement,l=localStorage.getItem('lang'),t=localStorage.getItem('theme');if(l==='ar'){h.lang='ar';h.dir='rtl'}if(t==='light')h.dataset.theme='light';h.className='js'}catch(e){document.documentElement.className='js'}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Inter:wght@400;500;600&family=Press+Start+2P&family=Space+Grotesk:wght@500;700&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip"></a>
+<header class="top"><div class="wrap bar">
+<a class="brand" href="#home" id="brand"></a>
+<button class="menu-btn" id="menu" aria-expanded="false" aria-controls="nav"><span class="sr" data-i18n="menu"></span><i></i></button>
+<nav id="nav" aria-label="Main"><ul>
+<li><a href="#home" data-i18n="nHome"></a></li><li><a href="#about" data-i18n="nAbout"></a></li><li><a href="#team" data-i18n="nTeam"></a></li><li><a href="#games" data-i18n="nGames"></a></li><li><a href="#journey" data-i18n="nJourney"></a></li><li><a href="#contact" data-i18n="nContact"></a></li></ul>
+<div class="tools"><button class="chip lang-btn" type="button"></button><button class="chip theme-btn" type="button"></button></div></nav>
+</div></header>
+<main id="main">
+<section id="home" class="hero"><div class="wrap">
+<p class="eyebrow" data-i18n="descriptor"></p>
+<h1 data-i18n="h1"></h1>
+<p class="lead" data-i18n="sub"></p>
+<div class="cta"><a class="btn pri" href="#games" data-i18n="cta1"></a><a class="btn" href="#about" data-i18n="cta2"></a></div>
+</div></section>
+<section id="about" class="sec"><div class="wrap">
+<h2 data-i18n="aboutTitle"></h2>
+<p class="big" data-i18n="aboutText"></p>
+<div class="two"><article class="panel"><h3 data-i18n="visionTitle"></h3><p data-i18n="vision"></p></article><article class="panel"><h3 data-i18n="philTitle"></h3><p data-i18n="phil"></p></article></div>
+</div></section>
+<section id="team" class="sec alt"><div class="wrap">
+<h2 data-i18n="teamTitle"></h2>
+<p class="intro" data-i18n="teamIntro"></p>
+<ul class="skills" id="skills"></ul>
+<div class="team-grid" id="teamGrid"></div>
+</div></section>
+<section id="games" class="sec"><div class="wrap">
+<h2 data-i18n="gamesTitle"></h2>
+<p class="intro" data-i18n="gamesIntro"></p>
+<div class="games" id="gameGrid"></div>
+</div></section>
+<section id="journey" class="sec alt"><div class="wrap narrow center">
+<h2 data-i18n="jTitle"></h2><p class="big" data-i18n="jText"></p>
+</div></section>
+<section id="contact" class="sec"><div class="wrap">
+<h2 data-i18n="cTitle"></h2><p class="intro" data-i18n="cText"></p>
+<ul class="contact" id="contactList"></ul>
+</div></section>
+</main>
+<footer class="foot"><div class="wrap">
+<div><strong id="fBrand"></strong><p data-i18n="fLine"></p></div>
+<nav aria-label="Footer"><ul><li><a href="#home" data-i18n="nHome"></a></li><li><a href="#about" data-i18n="nAbout"></a></li><li><a href="#team" data-i18n="nTeam"></a></li><li><a href="#games" data-i18n="nGames"></a></li><li><a href="#journey" data-i18n="nJourney"></a></li><li><a href="#contact" data-i18n="nContact"></a></li></ul></nav>
+<div class="tools"><button class="chip lang-btn" type="button"></button><button class="chip theme-btn" type="button"></button></div>
+<small id="copy"></small>
+</div></footer>
+<script src="js/content.js"></script><script src="js/main.js" defer></script>
+</body></html>
